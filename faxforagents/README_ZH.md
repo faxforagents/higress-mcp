@@ -28,7 +28,7 @@ Fax for Agents 提供传真 API、托管 MCP 服务和 SDK，供 AI 智能体发
 产品由 JSB Holdings LLC 开发。
 
 [mcp-server.yaml](mcp-server.yaml) 将七个 REST 操作映射为 Higress MCP 工具。
-独立托管服务 `https://mcp.faxforagents.com/mcp` 提供 15 个工具。
+独立托管服务 `https://mcp.faxforagents.com/mcp` 提供 18 个工具。
 本配置直接调用 `https://api.faxforagents.com`。
 
 ## 工具
